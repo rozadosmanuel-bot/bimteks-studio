@@ -13,6 +13,7 @@ const PORTADA = {
   mail: "rozadosmanuel@gmail.com",
   instagram: "estudiobimteks",
   condiciones: "",       // dirección de las condiciones de uso; vacío = no se muestra
+  analytics: "G-YWM165W89T",   // ID de medición de Google Analytics; vacío = no se mide nada
   auspiciante: null,     // ejemplo: { nombre: "Marca", texto: "Qué ofrece", enlace: "https://..." }
 
   grupos: ["Diseñar", "Presupuestar y planificar", "Controlar y gestionar", "Documentar"],

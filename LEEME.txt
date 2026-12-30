@@ -9,3 +9,4 @@ apps.js      Lista de apps, mail e Instagram. Es el único que se toca.
 iconos.js    Dibujos de los íconos.
 pagina.js    Arma la página.
 estilos.css  Colores y tamaños.
+medicion.js  Contador de Google Analytics y aviso de cookies.

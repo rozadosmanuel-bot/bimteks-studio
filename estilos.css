@@ -69,3 +69,11 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
   .app svg{width:min(116px,86%);margin-bottom:10px}
   .app h3{font-size:18px}.app p{font-size:15px;margin-bottom:12px}
 }
+
+.cookies{position:fixed;z-index:5;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(760px,100% - 24px);background:#fff;border-radius:9px;box-shadow:0 0 0 1px var(--linea),0 8px 30px #003b5140;padding:14px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
+.cookies[hidden]{display:none}
+.cookies p{flex:1 1 300px;font-size:15px;line-height:1.4}
+.cookies div{display:flex;gap:10px;flex:1 0 auto;justify-content:flex-end}
+.cookies button{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1.5px solid var(--petroleo);background:#fff;color:var(--petroleo-texto);cursor:pointer;flex:1 0 auto}
+.cookies button:hover{background:var(--celeste-fondo)}
+footer button{font:600 17px Barlow,sans-serif;color:#fff;background:none;border:0;padding:0;min-height:44px;text-decoration:underline;cursor:pointer}
