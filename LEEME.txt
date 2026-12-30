@@ -1,0 +1,11 @@
+﻿PORTADA DE APPS BIMTEKS
+Dirección: https://rozadosmanuel-bot.github.io/bimteks-studio/
+
+PUBLICAR UNA APP NUEVA
+En GitHub, abrir apps.js, tocar el lápiz, pegar la dirección entre las comillas de "enlace" y tocar Commit changes.
+
+ARCHIVOS
+apps.js      Lista de apps, mail e Instagram. Es el único que se toca.
+iconos.js    Dibujos de los íconos.
+pagina.js    Arma la página.
+estilos.css  Colores y tamaños.
